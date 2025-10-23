@@ -1,0 +1,14 @@
+- Add useState for events list ✓
+- Add state for modal (show/hide, edit mode, current event) ✓
+- Create form fields in modal for event details ✓
+- Implement handleAddEvent function ✓
+- Implement handleEditEvent function ✓
+- Implement handleDeleteEvent with confirmation ✓
+- Update Edit and Delete buttons with onClick handlers ✓
+- Update Add button with onClick ✓
+- Style modal to look humanly (centered, nice form, buttons) ✓
+- Replace Recent Bookings with Manage Users section
+- Add sample users data
+- Add state for users
+- Create table for users with deactivate/activate and delete actions
+- Implement handleDeactivateUser and handleDeleteUser functions
